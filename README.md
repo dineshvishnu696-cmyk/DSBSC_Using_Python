@@ -64,7 +64,7 @@ plt.show()
 ```
 Output Waveform
 
-<img width="381" height="294" alt="image" src="https://github.com/user-attachments/assets/34d7e1ee-2989-4159-8198-a370b8fbff1d" />
+<img width="914" height="722" alt="image" src="https://github.com/user-attachments/assets/1719a085-4a66-4322-ab8c-3e76bdb1dfac" />
 
 Tabular Column
 
